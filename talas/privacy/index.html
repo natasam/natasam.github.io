@@ -16,13 +16,13 @@ h2{font-size:20px;margin:32px 0 8px} a{color:var(--link)} li{margin:6px 0}
 <p>Talas plays Balkan radio stations on iPhone, iPad and Android, and in compatible cars through CarPlay, Android Auto or Android Automotive OS. It has no account, no ads and no analytics, and I don't receive any data about you. To find and play stations, Talas talks to a public radio directory and to the stations' own streaming servers, as described below.</p>
 <h2>What Talas sends, and to whom</h2>
 <ul>
-<li><strong>radio-browser.info</strong>, a free, community-run directory of internet radio. Talas asks it for the stations of a country, for stations by id, and for the stations that match what you type in search. When you play a station, Talas also tells the directory that the station was played, which feeds the directory's public popularity count. These requests contain the search text or station id, not your name or any account.</li>
+<li><strong>radio-browser.info</strong>, a free, community-run directory of internet radio. Talas asks it for the stations of a country, for stations by id, and for the stations that match what you type in search. When you play a station, Talas also tells the directory that the station was played, which feeds the directory's public popularity count. <a href="https://www.radio-browser.info/faq">Radio Browser says</a> it keeps the IP address for these station-play requests for 24 hours to prevent duplicate counts. These requests contain the search text or station id, not your name or any account.</li>
 <li><strong>The radio station you play.</strong> The audio comes directly from the station's streaming server, like in any radio app or web player.</li>
 </ul>
 <p>Like any internet request, these servers see your device's IP address and a technical app identifier (user agent) and may keep them in their logs under their own policies. Talas doesn't send your location, contacts or any identifier of your device or account. Some stations only stream over plain HTTP, which is not encrypted; directory requests use HTTPS.</p>
 <h2>What stays on your device</h2>
 <ul>
-<li>Your favorite stations, recently played stations and settings such as the sleep timer.</li>
+<li>Your favorite stations, recently played stations, and cached station details. The sleep timer runs on your device.</li>
 <li>They are stored only in the app. Removing a favorite deletes it, and deleting the app deletes everything.</li>
 <li>Your device's own backup (Google or iCloud) may include this data if you have backup turned on.</li>
 </ul>
