@@ -1,1 +1,183 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ingred: see the additives in your food</title><meta name="description" content="Ingred scans food barcodes and explains every additive in plain words. No account, no ads."><link rel="canonical" href="https://natasam.github.io/ingred/"><style>body{margin:0;font:17px/1.6 -apple-system,Segoe UI,Roboto,sans-serif;background:#fbfbf9;color:#1d2421}main{max-width:680px;margin:0 auto;padding:40px 20px}a{color:#1e6b55}.btn{display:inline-block;background:#1e6b55;color:#fff;padding:10px 18px;border-radius:999px;text-decoration:none;font-weight:600}</style></head><body><main><h1>Ingred</h1><p>See the additives in your food. Scan a barcode and every additive is explained in plain words. No account, no ads.</p><p><a class="btn" href="https://play.google.com/store/apps/details?id=com.natasam.ingred">Get Ingred on Google Play</a></p><p><a href="/ingred/e-numbers/">Browse all E-numbers</a> · <a href="/ingred/privacy/">Privacy policy</a> · <a href="/support/">Support</a></p></main></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ingred: scan food barcodes and see every additive in plain words</title>
+<meta name="description" content="Ingred is a free food additive scanner. Scan a barcode, see every E-number explained in plain words, with notes for pregnancy, children and diabetes. No account, no ads.">
+<link rel="canonical" href="https://natasam.github.io/ingred/">
+<link rel="icon" type="image/png" href="/ingred/img/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ingred: see the additives in your food">
+<meta property="og:description" content="Scan a barcode and every E-number is explained in plain words. No account, no ads.">
+<meta property="og:url" content="https://natasam.github.io/ingred/">
+<meta property="og:image" content="https://natasam.github.io/ingred/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"SoftwareApplication","name":"Ingred","applicationCategory":"HealthApplication","operatingSystem":"Android","description":"Food additive scanner. Scan a barcode and see every additive explained in plain words.","url":"https://natasam.github.io/ingred/","image":"https://natasam.github.io/ingred/img/icon.png","downloadUrl":"https://play.google.com/store/apps/details?id=com.natasam.ingred","author":{"@type":"Person","name":"Natasha Misic"},"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Is Ingred free?","acceptedAnswer":{"@type":"Answer","text":"The app is free to download and includes 3 free product checks. A one-time purchase then unlocks it for good. There is no subscription and no account."}},
+{"@type":"Question","name":"Does Ingred have ads or tracking?","acceptedAnswer":{"@type":"Answer","text":"No. Ingred has no ads and needs no account."}},
+{"@type":"Question","name":"Where do the safety ratings come from?","acceptedAnswer":{"@type":"Answer","text":"Ratings are Ingred's summary of published sources such as EFSA and WHO assessments. They are general information, not medical advice."}},
+{"@type":"Question","name":"Is Ingred available on iPhone?","acceptedAnswer":{"@type":"Answer","text":"Ingred is on Google Play now. The iPhone version is in preparation."}}
+]}]}
+</script>
+<style>
+:root{--bg:#f7f6f1;--ink:#16261f;--muted:#55645d;--green:#1f6b52;--green2:#2c8a6a;--card:#fff;--line:#e2e6e1;--soft:#e9f1ec;--warm:#f6e9dc}
+@media (prefers-color-scheme:dark){:root{--bg:#101512;--ink:#e9eeea;--muted:#a3b0a9;--green:#7fd1b4;--green2:#7fd1b4;--card:#18201c;--line:#26302b;--soft:#1b2a23;--warm:#2a2119}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--green)}img{max-width:100%;display:block}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header.top{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:21px;color:var(--ink);text-decoration:none}
+.brand img{width:36px;height:36px;border-radius:9px}
+nav a{margin-left:18px;font-size:15px;text-decoration:none;color:var(--muted)}nav a:hover{color:var(--green)}
+.btn{display:inline-block;background:var(--green);color:#fff;padding:13px 24px;border-radius:999px;text-decoration:none;font-weight:600}
+@media (prefers-color-scheme:dark){.btn{color:#0c1a14}}
+.btn.ghost{background:transparent;color:var(--green);border:1.5px solid var(--green)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center;padding:36px 0 56px}
+h1{font-size:clamp(34px,5.2vw,56px);line-height:1.08;margin:0 0 16px;letter-spacing:-.02em}
+h1 em{font-style:normal;color:var(--green)}
+.lead{font-size:19px;color:var(--muted);max-width:30em}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0 10px}
+.note{font-size:14px;color:var(--muted)}
+.phones{position:relative;height:560px}
+.phones img{position:absolute;height:auto;border-radius:30px;box-shadow:0 18px 48px rgba(10,40,30,.22);border:6px solid #12181a}
+.phones .a{width:230px;left:0;top:60px;transform:rotate(-5deg)}.phones .b{width:240px;right:0;top:0;transform:rotate(4deg)}
+section{padding:48px 0}
+h2{font-size:clamp(26px,3.4vw,36px);line-height:1.15;margin:0 0 10px;letter-spacing:-.01em}
+.sub{color:var(--muted);max-width:36em;margin:0 0 28px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.card h3{margin:8px 0 6px;font-size:19px}.card p{margin:0;color:var(--muted);font-size:16px}
+.num{width:34px;height:34px;border-radius:50%;background:var(--soft);color:var(--green);display:grid;place-items:center;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.band{background:var(--soft);border-radius:28px;padding:36px 28px}
+.shots{display:flex;gap:16px;overflow-x:auto;padding:6px 2px 18px;scroll-snap-type:x mandatory}
+.shots figure{margin:0;flex:0 0 232px;scroll-snap-align:start}
+.shots img{height:auto;border-radius:26px;border:5px solid #12181a;box-shadow:0 10px 28px rgba(10,40,30,.15)}
+.shots figcaption{font-size:14px;color:var(--muted);margin-top:10px;text-align:center}
+.chips a{display:inline-block;margin:4px 8px 4px 0;padding:7px 14px;border:1px solid var(--line);background:var(--card);border-radius:999px;text-decoration:none;font-size:15px}
+.chips a:hover{border-color:var(--green)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:10px 0}
+summary{cursor:pointer;font-weight:600}details p{margin:10px 0 0;color:var(--muted)}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:28px 0 56px;color:var(--muted);font-size:15px}
+footer a{margin-right:16px}
+@media (max-width:820px){.hero,.two{grid-template-columns:1fr}.steps,.grid{grid-template-columns:1fr}.phones{height:470px;margin-top:8px}.phones .a{width:180px}.phones .b{width:190px}nav a.hide{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+<a class="brand" href="/ingred/"><img src="/ingred/img/icon.png" alt="" width="36" height="36">Ingred</a>
+<nav><a class="hide" href="#how">How it works</a><a class="hide" href="#e-numbers">E-numbers</a><a class="hide" href="#faq">FAQ</a><a href="https://play.google.com/store/apps/details?id=com.natasam.ingred">Get the app</a></nav>
+</header>
+
+<main>
+<div class="hero">
+<div>
+<h1>What's really<br>in your <em>food</em>?</h1>
+<p class="lead">Scan a barcode and Ingred explains every additive in plain words, with who should take care: children, pregnancy, blood sugar. No account. No ads.</p>
+<div class="cta">
+<a class="btn" href="https://play.google.com/store/apps/details?id=com.natasam.ingred">Get Ingred on Google Play</a>
+<a class="btn ghost" href="/ingred/e-numbers/">Browse E-numbers</a>
+</div>
+<p class="note">3 free checks, then one purchase unlocks it for good. iPhone version coming soon.</p>
+</div>
+<div class="phones" aria-hidden="true">
+<img class="a" src="/ingred/img/additive.webp" alt="" width="540" height="1171">
+<img class="b" src="/ingred/img/product.webp" alt="" width="540" height="1171" fetchpriority="high">
+</div>
+</div>
+
+<section id="how">
+<h2>Three steps to a clearer label</h2>
+<p class="sub">No reading tiny print, no searching for codes.</p>
+<div class="steps">
+<div class="card"><div class="num">1</div><h3>Scan or search</h3><p>Point the camera at a barcode, type an E-number or name, or describe a meal in words.</p></div>
+<div class="card"><div class="num">2</div><h3>See every additive</h3><p>Each one is rated and explained in plain language, including whether it is natural or made industrially.</p></div>
+<div class="card"><div class="num">3</div><h3>Decide for yourself</h3><p>See who should take care, compare products side by side and keep the foods you trust.</p></div>
+</div>
+</section>
+
+<section>
+<div class="band">
+<h2>Made for everyday shopping</h2>
+<p class="sub">Everything you need to understand a label, in one calm app.</p>
+<div class="grid">
+<div class="card"><h3>226 additives explained</h3><p>Search by E-number, name or alias, with a short explanation of what each one does.</p></div>
+<div class="card"><h3>Who should take care</h3><p>Notes for children, pregnancy and people watching their blood sugar.</p></div>
+<div class="card"><h3>Calories per portion</h3><p>Type a meal, adjust portions and see an estimate for what you actually eat.</p></div>
+<div class="card"><h3>Favorites</h3><p>Keep the products you trust and see their score and additives side by side.</p></div>
+<div class="card"><h3>Your language</h3><p>English, German, French, Spanish, Italian, Croatian, Bosnian, Serbian and Arabic.</p></div>
+<div class="card"><h3>Private by design</h3><p>No account and no ads. Your history stays on your phone.</p></div>
+</div>
+</div>
+</section>
+
+<section>
+<h2>A look inside</h2>
+<p class="sub">Real screens from the app.</p>
+<div class="shots">
+<figure><img loading="lazy" src="/ingred/img/product.webp" alt="Ingred product screen listing a snack's additives" width="540" height="1171"><figcaption>Scan a barcode, get the full picture</figcaption></figure>
+<figure><img loading="lazy" src="/ingred/img/additive.webp" alt="Ingred additive screen for E621 with who should take care" width="540" height="1171"><figcaption>Know what each E-number means</figcaption></figure>
+<figure><img loading="lazy" src="/ingred/img/home.webp" alt="Ingred home screen with scan and describe options" width="540" height="1171"><figcaption>Scan, search or describe</figcaption></figure>
+<figure><img loading="lazy" src="/ingred/img/library.webp" alt="Ingred additive library" width="540" height="1171"><figcaption>Search the additive library</figcaption></figure>
+<figure><img loading="lazy" src="/ingred/img/meal.webp" alt="Ingred meal screen with calories per portion" width="540" height="1171"><figcaption>Calories for your portion</figcaption></figure>
+<figure><img loading="lazy" src="/ingred/img/favorites.webp" alt="Ingred favorites list with scores" width="540" height="1171"><figcaption>Keep the foods you trust</figcaption></figure>
+</div>
+</section>
+
+<section id="e-numbers">
+<div class="two">
+<div>
+<h2>Look up any E-number</h2>
+<p class="sub">Not at the shop? Every additive in Ingred has its own page that explains what it is, what it is used for and how it is rated.</p>
+<a class="btn" href="/ingred/e-numbers/">See all E-numbers</a>
+</div>
+<div class="chips">
+<a href="/ingred/e-numbers-to-avoid/">E-numbers to avoid</a>
+<a href="/ingred/e-numbers-children/">For children</a>
+<a href="/ingred/e-numbers-pregnancy/">In pregnancy</a>
+<a href="/ingred/e-numbers-diabetes/">With diabetes</a>
+<a href="/ingred/natural-e-numbers/">Natural E-numbers</a>
+<a href="/ingred/safe-e-numbers/">Generally safe</a>
+<a href="/ingred/e-numbers/e171/">E171</a>
+<a href="/ingred/e-numbers/e621/">E621</a>
+<a href="/ingred/e-numbers/e330/">E330</a>
+<a href="/ingred/de/e-nummern/">Deutsch</a>
+<a href="/ingred/fr/numeros-e/">Français</a>
+<a href="/ingred/es/aditivos-e/">Español</a>
+<a href="/ingred/it/additivi-e/">Italiano</a>
+<a href="/ingred/hr/e-brojevi/">Hrvatski</a>
+<a href="/ingred/sr/e-brojevi/">Srpski</a>
+</div>
+</div>
+</section>
+
+<section id="faq">
+<h2>Questions</h2>
+<details><summary>Is Ingred free?</summary><p>The app is free to download and includes 3 free product checks. A one-time purchase then unlocks it for good. There is no subscription and no account.</p></details>
+<details><summary>Does it have ads or tracking?</summary><p>No. Ingred has no ads and needs no account.</p></details>
+<details><summary>Where do the ratings come from?</summary><p>Ratings are Ingred's summary of published sources such as EFSA and WHO assessments. They are general information, not medical advice, and rules differ by country. If you have a medical condition or allergy, ask your doctor or pharmacist.</p></details>
+<details><summary>Is it on iPhone?</summary><p>Ingred is on Google Play now. The iPhone version is in preparation.</p></details>
+<details><summary>Something looks wrong or missing</summary><p>Write to <a href="mailto:greencodeinnovations@gmail.com">greencodeinnovations@gmail.com</a>. Product and additive feedback is very welcome.</p></details>
+</section>
+
+<section style="text-align:center">
+<h2>See what is in your food</h2>
+<p class="sub" style="margin-inline:auto">Scan the next thing in your basket.</p>
+<a class="btn" href="https://play.google.com/store/apps/details?id=com.natasam.ingred">Get Ingred on Google Play</a>
+</section>
+</main>
+
+<footer>
+<a href="/ingred/privacy/">Privacy policy</a><a href="/support/">Support</a><a href="/">More apps by Natasha Misic</a>
+<p>Ingred gives general information, not medical advice. Google Play is a trademark of Google LLC.</p>
+</footer>
+</div>
+</body>
+</html>
