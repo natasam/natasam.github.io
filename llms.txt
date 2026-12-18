@@ -1,0 +1,40 @@
+# Natasha Misic apps
+
+> Apps by independent developer Natasha Misic. The main one is Ingred, a food additive scanner for iPhone and Android. This site holds Ingred's website, its E-number reference pages in seven languages, and privacy and support pages for all apps.
+
+## Ingred: food additive scanner
+
+Ingred shows the additives in food. You scan a product barcode, or type an E-number or ingredient name, and Ingred lists every additive with a plain-language rating (considered safe, worth watching, best avoided), what it is used for, whether it is natural or made industrially, and who should take care (children, pregnancy, people watching their blood sugar). It also estimates calories per portion. Product data comes from Open Food Facts; additive ratings are Ingred's summary of published sources such as EFSA and WHO assessments. Ingred gives general information, not medical advice.
+
+Key facts:
+- Platforms: iPhone (App Store) and Android (Google Play).
+- Price: free to download; a one-time in-app purchase (4.99 EUR) unlocks the app. No subscription, no account, no ads.
+- Additive library: about 500 food additives (E-numbers), searchable by code, name or alias.
+- App languages: English, German, French, Spanish, Italian, Croatian, Bosnian, Serbian, Arabic.
+- Privacy: history stays on the phone. Optional AI features send only the photo or product data, after the user agrees.
+
+- [Ingred website](https://natasam.github.io/ingred/): what the app does, screenshots, FAQ
+- [Ingred on the App Store](https://apps.apple.com/app/id6843603847)
+- [Ingred on Google Play](https://play.google.com/store/apps/details?id=com.natasam.ingred)
+- [All E-numbers explained](https://natasam.github.io/ingred/e-numbers/): one page per additive with function, origin, Ingred's rating and who should take care
+- [E-numbers to avoid](https://natasam.github.io/ingred/e-numbers-to-avoid/): additives Ingred rates as best avoided
+- [E-numbers and children](https://natasam.github.io/ingred/e-numbers-children/)
+- [E-numbers in pregnancy](https://natasam.github.io/ingred/e-numbers-pregnancy/)
+- [E-numbers and diabetes](https://natasam.github.io/ingred/e-numbers-diabetes/)
+- [Natural E-numbers](https://natasam.github.io/ingred/natural-e-numbers/)
+- [Generally safe E-numbers](https://natasam.github.io/ingred/safe-e-numbers/)
+- [Ingred privacy policy](https://natasam.github.io/ingred/privacy/)
+
+## E-number pages in other languages
+
+- [Deutsch: E-Nummern](https://natasam.github.io/ingred/de/e-nummern/)
+- [Français: numéros E](https://natasam.github.io/ingred/fr/numeros-e/)
+- [Español: aditivos E](https://natasam.github.io/ingred/es/aditivos-e/)
+- [Italiano: additivi E](https://natasam.github.io/ingred/it/additivi-e/)
+- [Hrvatski: E-brojevi](https://natasam.github.io/ingred/hr/e-brojevi/)
+- [Srpski: E-brojevi](https://natasam.github.io/ingred/sr/e-brojevi/)
+
+## Optional
+
+- [Support for all apps](https://natasam.github.io/support/)
+- [All apps by Natasha Misic](https://natasam.github.io/)
