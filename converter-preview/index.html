@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Statement converter (preview)</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#0f172a;--muted:#475569;--line:#e2e8f0;--ok:#166534;--okbg:#dcfce7;--warn:#92400e;--warnbg:#fef3c7;--bad:#991b1b;--badbg:#fee2e2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:14px 24px;background:var(--card);border-bottom:1px solid var(--line)}
+.brand{font-weight:700;font-size:18px}.brand small{font-weight:500;color:var(--muted);margin-left:8px}
+.badge{font-size:13px;font-weight:600;color:var(--ok);background:var(--okbg);padding:6px 12px;border-radius:999px}
+main{max-width:1100px;margin:0 auto;padding:28px 20px 64px}
+h1{font-size:clamp(26px,4vw,38px);line-height:1.15;margin:8px 0 8px;text-align:center}
+.lead{text-align:center;color:var(--muted);margin:0 auto 22px;max-width:620px}
+#drop{display:block;border:2px dashed #94a3b8;border-radius:18px;background:var(--card);padding:38px 24px;text-align:center;cursor:pointer}
+#drop.over{border-color:var(--ink);background:#eef2ff}
+#drop strong{display:block;font-size:19px;margin-bottom:10px}
+.btn{font:inherit;font-weight:600;min-height:44px;padding:0 20px;border-radius:10px;border:0;background:var(--ink);color:#fff;cursor:pointer}
+.btn.ghost{background:var(--card);color:var(--ink);border:1px solid #cbd5e1}
+.file{margin-top:26px;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.file h2{font-size:16px;margin:0;padding:14px 18px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.file h2 span{font-weight:500;color:var(--muted);font-size:14px}
+.status{padding:11px 18px;font-size:14px}.status.ok{background:var(--okbg);color:#14532d}.status.warn{background:var(--warnbg);color:#78350f}.status.bad{background:var(--badbg);color:var(--bad)}
+.scroll{overflow-x:auto;max-height:460px;overflow-y:auto}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th{position:sticky;top:0;background:#f1f5f9;text-align:left;font-weight:600;color:var(--muted);padding:9px 10px;border-bottom:1px solid #cbd5e1;white-space:nowrap}
+td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.flag td{background:var(--warnbg)}
+.actions{display:flex;gap:10px;flex-wrap:wrap;padding:14px 18px;border-top:1px solid var(--line);align-items:center}
+.actions small{color:var(--muted);margin-left:auto}
+footer{color:var(--muted);font-size:13px;text-align:center;margin-top:36px}
+</style>
+</head>
+<body>
+<header><div class="brand">Statement converter<small>preview</small></div><div class="badge">Runs in your browser. Nothing is uploaded.</div></header>
+<main>
+<h1>Bank statement PDF to Excel</h1>
+<p class="lead">Drop one or more statements. You get a table, and a check that the rows add up to the balance printed on the statement.</p>
+<label id="drop" for="pick"><strong>Drag PDF statements here</strong><span class="btn" role="button">Choose files</span><input id="pick" type="file" accept="application/pdf,.pdf" multiple hidden></label>
+<div id="out" aria-live="polite"></div>
+<footer>Preview build. Scanned statements (pictures without selectable text) are not supported yet.</footer>
+</main>
+<script src="./vendor/fflate.js"></script>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
